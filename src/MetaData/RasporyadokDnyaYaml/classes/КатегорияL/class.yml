@@ -1,0 +1,12 @@
+name: КатегорияL
+stereotype: «listform»
+description: Категория
+caption: Категория
+formViews:
+  - name: listview
+    viewName: КатегорияL
+    viewClassName: Категория
+    dataObjectTypes:
+      - className: Категория
+        newContainerName: КатегорияE
+        editContainerName: КатегорияE

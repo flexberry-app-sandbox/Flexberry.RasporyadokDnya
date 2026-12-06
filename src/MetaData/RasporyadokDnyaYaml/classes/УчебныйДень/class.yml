@@ -1,0 +1,20 @@
+name: УчебныйДень
+description: Учебный день
+caption: Учебный день
+attributes:
+  - name: ДатаДня
+    type: string
+    order: 1
+    isNullable: true
+  - name: ВремяПодъема
+    type: string
+    order: 2
+    isNullable: true
+  - name: ВремяОтбоя
+    type: string
+    order: 3
+    isNullable: true
+  - name: СонМинут
+    type: int
+    order: 4
+    isNullable: true

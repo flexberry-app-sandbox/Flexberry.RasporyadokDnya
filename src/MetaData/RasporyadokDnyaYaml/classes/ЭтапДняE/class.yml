@@ -1,0 +1,8 @@
+name: ЭтапДняE
+stereotype: «editform»
+description: Этап дня
+caption: Этап дня
+formViews:
+  - name: editview
+    viewName: ЭтапДняE
+    viewClassName: ЭтапДня

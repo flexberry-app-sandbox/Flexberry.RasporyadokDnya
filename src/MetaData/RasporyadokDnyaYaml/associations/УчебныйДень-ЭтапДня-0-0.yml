@@ -1,0 +1,5 @@
+startClassName: УчебныйДень
+startMultiplicity: 1
+endClassName: ЭтапДня
+endMultiplicity: '*'
+storage: УчебныйДень

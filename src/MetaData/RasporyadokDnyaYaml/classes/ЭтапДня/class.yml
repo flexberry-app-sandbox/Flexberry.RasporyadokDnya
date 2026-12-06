@@ -1,0 +1,24 @@
+name: ЭтапДня
+description: Этап дня
+caption: Этап дня
+attributes:
+  - name: Название
+    type: string
+    order: 1
+    isNullable: true
+  - name: Начало
+    type: string
+    order: 2
+    isNullable: true
+  - name: Конец
+    type: string
+    order: 3
+    isNullable: true
+  - name: ДлитМин
+    type: int
+    order: 4
+    isNullable: true
+  - name: ЛимитМин
+    type: int
+    order: 5
+    isNullable: true

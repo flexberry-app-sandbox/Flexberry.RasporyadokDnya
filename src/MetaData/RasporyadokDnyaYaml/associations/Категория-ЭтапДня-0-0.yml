@@ -1,0 +1,5 @@
+startClassName: Категория
+startMultiplicity: 1
+endClassName: ЭтапДня
+endMultiplicity: '*'
+storage: Категория

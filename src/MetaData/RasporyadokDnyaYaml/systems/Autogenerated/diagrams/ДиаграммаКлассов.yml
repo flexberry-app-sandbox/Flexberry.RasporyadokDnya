@@ -1,0 +1,32 @@
+diagramType: CAD
+name: ДиаграммаКлассов
+primitives:
+  - type: CADClass
+    caseName: Категория
+    position: 150, 205
+    size: 135, 78
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЭтапДня
+    position: 420, 201
+    size: 135, 118
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: УчебныйДень
+    position: 710, 201
+    size: 168, 104
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: Категория
+    endPrimitive: ЭтапДня
+    points:
+      - 220, 260
+      - 487, 275
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: УчебныйДень
+    endPrimitive: ЭтапДня
+    points:
+      - 790, 270
+      - 487, 275
+    font: DejaVu Sans 9pt

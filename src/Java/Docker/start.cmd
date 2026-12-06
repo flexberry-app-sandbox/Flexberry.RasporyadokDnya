@@ -1,0 +1,1 @@
+docker-compose -p rasporyadokdnya-java up -d

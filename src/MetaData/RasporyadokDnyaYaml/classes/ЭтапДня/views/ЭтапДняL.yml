@@ -1,0 +1,16 @@
+name: ЭтапДняL
+properties:
+  - name: Название
+    caption: Название
+  - name: Начало
+    caption: Начало
+  - name: Конец
+    caption: Конец
+  - name: ДлитМин
+    caption: Длит мин
+  - name: ЛимитМин
+    caption: Лимит мин
+  - name: Категория.Название
+    caption: Название
+  - name: УчебныйДень.ДатаДня
+    caption: Дата дня

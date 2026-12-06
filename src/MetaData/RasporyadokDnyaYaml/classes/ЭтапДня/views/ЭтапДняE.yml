@@ -1,0 +1,28 @@
+name: ЭтапДняE
+properties:
+  - name: Название
+    caption: Название
+  - name: Начало
+    caption: Начало
+  - name: Конец
+    caption: Конец
+  - name: ДлитМин
+    caption: Длит мин
+  - name: ЛимитМин
+    caption: Лимит мин
+  - name: Категория
+    caption: Категория
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: Название
+  - name: Категория.Название
+    caption: Название
+    visible: false
+  - name: УчебныйДень
+    caption: Учебный день
+    isMaster: true
+    lookupType: standard
+    masterPropertyName: ДатаДня
+  - name: УчебныйДень.ДатаДня
+    caption: Дата дня
+    visible: false

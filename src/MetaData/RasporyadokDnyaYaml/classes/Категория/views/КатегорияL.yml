@@ -1,0 +1,6 @@
+name: КатегорияL
+properties:
+  - name: Название
+    caption: Название
+  - name: Приоритет
+    caption: Приоритет

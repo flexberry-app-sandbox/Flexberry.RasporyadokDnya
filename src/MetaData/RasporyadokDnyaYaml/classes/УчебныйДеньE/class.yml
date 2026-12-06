@@ -1,0 +1,8 @@
+name: УчебныйДеньE
+stereotype: «editform»
+description: Учебный день
+caption: Учебный день
+formViews:
+  - name: editview
+    viewName: УчебныйДеньE
+    viewClassName: УчебныйДень

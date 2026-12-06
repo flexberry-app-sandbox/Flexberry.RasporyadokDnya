@@ -1,0 +1,31 @@
+diagramType: CAD
+name: RasporyadokDnya
+primitives:
+  - type: CADClass
+    caseName: КатегорияE
+    position: 150, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: КатегорияL
+    position: 450, 210
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЭтапДняE
+    position: 150, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЭтапДняL
+    position: 450, 270
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: УчебныйДеньE
+    position: 150, 330
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: УчебныйДеньL
+    position: 450, 330
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: RasporyadokDnya
+    position: 300, 150
+    font: DejaVu Sans 9pt

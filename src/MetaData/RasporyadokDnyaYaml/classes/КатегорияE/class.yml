@@ -1,0 +1,8 @@
+name: КатегорияE
+stereotype: «editform»
+description: Категория
+caption: Категория
+formViews:
+  - name: editview
+    viewName: КатегорияE
+    viewClassName: Категория

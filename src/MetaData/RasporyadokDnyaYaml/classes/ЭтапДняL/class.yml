@@ -1,0 +1,12 @@
+name: ЭтапДняL
+stereotype: «listform»
+description: Этап дня
+caption: Этап дня
+formViews:
+  - name: listview
+    viewName: ЭтапДняL
+    viewClassName: ЭтапДня
+    dataObjectTypes:
+      - className: ЭтапДня
+        newContainerName: ЭтапДняE
+        editContainerName: ЭтапДняE

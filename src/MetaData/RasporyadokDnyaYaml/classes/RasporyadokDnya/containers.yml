@@ -1,0 +1,10 @@
+containers:
+  - className: КатегорияL
+    menuPath: RasporyadokDnya
+    caption: Категория
+  - className: ЭтапДняL
+    menuPath: RasporyadokDnya
+    caption: Этап дня
+  - className: УчебныйДеньL
+    menuPath: RasporyadokDnya
+    caption: Учебный день

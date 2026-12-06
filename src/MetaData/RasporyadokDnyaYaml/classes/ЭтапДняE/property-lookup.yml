@@ -1,0 +1,5 @@
+lookups:
+  - propertyName: Категория
+    containerName: КатегорияL
+  - propertyName: УчебныйДень
+    containerName: УчебныйДеньL

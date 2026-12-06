@@ -1,0 +1,12 @@
+name: Категория
+description: Категория
+caption: Категория
+attributes:
+  - name: Название
+    type: string
+    order: 1
+    isNullable: true
+  - name: Приоритет
+    type: int
+    order: 2
+    isNullable: true

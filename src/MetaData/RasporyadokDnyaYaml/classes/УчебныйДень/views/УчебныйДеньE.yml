@@ -1,0 +1,10 @@
+name: УчебныйДеньE
+properties:
+  - name: ДатаДня
+    caption: Дата дня
+  - name: ВремяПодъема
+    caption: Время подъема
+  - name: ВремяОтбоя
+    caption: Время отбоя
+  - name: СонМинут
+    caption: Сон минут

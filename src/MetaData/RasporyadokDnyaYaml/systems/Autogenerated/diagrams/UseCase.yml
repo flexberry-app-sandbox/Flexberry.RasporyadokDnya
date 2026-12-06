@@ -1,0 +1,56 @@
+diagramType: UCD
+name: UseCase
+primitives:
+  - type: STORMCASE.UML.ucd.Actor
+    caseName: Студент
+    position: 150, 235
+    size: 25, 60
+    font: DejaVu Sans 9pt
+  - type: UseCase
+    caseName: Создать учебный день
+    position: 450, 111
+    size: 152, 20
+    font: DejaVu Sans 9pt
+  - type: UndirectedAssoc
+    startPrimitive: Студент
+    endPrimitive: Создать учебный день
+    points:
+      - 160, 260
+      - 526, 121
+    font: DejaVu Sans 9pt
+  - type: UseCase
+    caseName: Добавить этапы дня
+    position: 450, 211
+    size: 138, 20
+    font: DejaVu Sans 9pt
+  - type: UseCase
+    caseName: Задать категории и лимиты
+    position: 450, 311
+    size: 181, 20
+    font: DejaVu Sans 9pt
+  - type: UseCase
+    caseName: Просмотреть список этапов
+    position: 450, 411
+    size: 182, 20
+    font: DejaVu Sans 9pt
+  - type: UndirectedAssoc
+    startPrimitive: Студент
+    endPrimitive: Добавить этапы дня
+    points:
+      - 160, 260
+      - 519, 221
+    font: DejaVu Sans 9pt
+  - type: UndirectedAssoc
+    startPrimitive: Студент
+    endPrimitive: Задать категории и лимиты
+    points:
+      - 160, 260
+      - 540, 321
+    font: DejaVu Sans 9pt
+  - type: UndirectedAssoc
+    startPrimitive: Студент
+    endPrimitive: Просмотреть список этапов
+    points:
+      - 160, 260
+      - 541, 421
+    font: DejaVu Sans 9pt
